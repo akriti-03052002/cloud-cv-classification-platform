@@ -1,0 +1,10 @@
+numpy
+pandas
+Pillow
+opencv-python-headless
+PyYAML
+scikit-learn
+matplotlib
+pytest
+fastapi
+uvicorn
