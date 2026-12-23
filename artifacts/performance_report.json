@@ -1,0 +1,53 @@
+{
+    "project": "cloud-cv-classification-platform",
+    "step": "8.15",
+    "report_type": "development_stub_performance",
+    "generated_at_utc": "2026-12-23T13:03:00.307618+00:00",
+    "test_results": {
+        "total": 43,
+        "passed": 43,
+        "failed": 0,
+        "duration_seconds": 0.35
+    },
+    "image": {
+        "path": "datasets/samples/performance_benchmark.png",
+        "original_resolution": "300x300",
+        "processed_resolution": "224x224"
+    },
+    "preprocessing_latency_ms": {
+        "average": 4.924,
+        "min": 4.4761,
+        "max": 6.5035
+    },
+    "module_stub_latency_ms": {
+        "clothing": {
+            "average": 6.1306,
+            "min": 5.9807,
+            "max": 6.4239
+        },
+        "colour": {
+            "average": 5.8202,
+            "min": 5.5256,
+            "max": 6.2871
+        },
+        "posture": {
+            "average": 6.3711,
+            "min": 5.9833,
+            "max": 7.2339
+        },
+        "safety_equipment": {
+            "average": 6.4874,
+            "min": 6.378,
+            "max": 6.6364
+        }
+    },
+    "schema_compliance": {
+        "clothing": true,
+        "colour": true,
+        "posture": true,
+        "safety_equipment": true
+    },
+    "model_accuracy": null,
+    "real_model_inference_latency": null,
+    "note": "These timings represent development stub execution, not trained model inference."
+}
