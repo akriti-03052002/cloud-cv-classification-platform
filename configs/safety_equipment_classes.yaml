@@ -1,0 +1,10 @@
+module: safety_equipment
+
+classes:
+  - helmet
+  - safety_vest
+  - safety_gloves
+  - safety_goggles
+  - safety_boots
+  - no_visible_equipment
+  - other

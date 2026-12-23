@@ -1,0 +1,9 @@
+module: posture
+
+classes:
+  - standing
+  - sitting
+  - walking
+  - bending
+  - crouching
+  - other

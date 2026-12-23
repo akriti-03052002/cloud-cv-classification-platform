@@ -1,0 +1,15 @@
+module: colour
+
+classes:
+  - black
+  - white
+  - grey
+  - red
+  - blue
+  - green
+  - yellow
+  - orange
+  - brown
+  - pink
+  - purple
+  - other

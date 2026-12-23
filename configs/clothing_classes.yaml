@@ -1,0 +1,9 @@
+module: clothing
+
+classes:
+  - upper_body_clothing
+  - lower_body_clothing
+  - full_body_clothing
+  - outerwear
+  - footwear
+  - other
