@@ -1,0 +1,40 @@
+project:
+  name: cloud-cv-classification-platform
+  version: 0.1.0
+  environment: development
+
+runtime:
+  platform: google_colab
+  device: auto
+  random_seed: 42
+
+input:
+  supported_images:
+    - jpg
+    - jpeg
+    - png
+  supported_videos:
+    - mp4
+    - avi
+    - mov
+
+classification:
+  modules:
+    clothing: true
+    colour: true
+    posture: true
+    safety_equipment: true
+
+  uncertainty:
+    enabled: true
+
+processing:
+  batch_size: 16
+  image_size: 224
+
+storage:
+  datasets: datasets
+  artifacts: artifacts
+
+logging:
+  level: INFO
