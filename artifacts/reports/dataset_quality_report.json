@@ -1,0 +1,24 @@
+{
+    "report_type": "dataset_quality_and_readiness",
+    "generated_at": "2026-12-24T05:17:40.874121+00:00",
+    "dataset_directory": "/content/cloud-cv-classification-platform/datasets/raw",
+    "discovery": {
+        "total_files": 0,
+        "supported_images": 0,
+        "valid_images": 0,
+        "invalid_images": 0,
+        "duplicate_groups": 0,
+        "duplicate_files": 0
+    },
+    "quality": {
+        "passed": 0,
+        "review_required": 0,
+        "invalid": 0,
+        "image_results": []
+    },
+    "training_readiness": {
+        "ready": false,
+        "status": "not_ready",
+        "reason": "No usable production images are currently available or some images require review."
+    }
+}
